@@ -33,7 +33,7 @@ Git is the source of truth, and the bot rebuilds its state from Git on every res
 
 Most "self-service deploy" tooling is either a bespoke internal CLI nobody remembers how to use,
 or a platform UI that's one more tab and one more login. Deployground meets people where they
-already are — a Slack form — and turns that into the GitOps PR your existing ArgoCD setup
+already are — a form where they communicate on a daily basis (Slack, MS Teams etc) — and turns that into the GitOps PR your existing ArgoCD setup
 already knows how to apply. If your team can approve a pull request, they already know how to
 operate this.
 
