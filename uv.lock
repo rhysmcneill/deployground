@@ -87,51 +87,51 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "fastcore"
-version = "2.3.24"
+version = "2.3.49"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/df/c0/674001fc6046474e97ec890048764bfe0ebef5e5d271481586e58ddb7858/fastcore-2.3.24.tar.gz", hash = "sha256:6cb891534ed682b4cf33e69928ea74341682d2cfd0705c0213fb4a040cf65a1b", size = 166750, upload-time = "2026-12-17T01:02:39.819Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/34/51/9b75bf64c18a5bd8346032809b55f634f3ed452683f28a7d82b7fb1c7ed1/fastcore-2.3.49.tar.gz", hash = "sha256:2180edbaa57f3c4de35371ac6b188e08b296f07b2f8d1ad1705d1eca12a78628", size = 172244, upload-time = "2026-12-31T09:31:13.04Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/37/ab/6e7b87068c3481dc4c0866cd676746a2356f86bf68808d230d65d4c7d51f/fastcore-2.3.24-py3-none-any.whl", hash = "sha256:e62065adf334931bb335b4b53fde97f45750c4eb6cd33f721dabda3432873ab5", size = 175177, upload-time = "2026-12-17T01:02:37.844Z" },
+    { url = "https://files.pythonhosted.org/packages/0a/96/f78e920b1d6fca1db1fea6feb78c32b66f038870c8589d25bc728c18edaf/fastcore-2.3.49-py3-none-any.whl", hash = "sha256:6b5dbef77ead0b64d9728ec1d268d992011d1e3a142d859d2f67b014982b7366", size = 181317, upload-time = "2026-12-31T09:31:10.109Z" },
 ]
 
 [[package]]
 name = "fastspec"
-version = "0.2.15"
+version = "0.2.21"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "fastcore" },
     { name = "fasttransport" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a9/e9/efa96f5b0a3f0182cc4325d9398fd9590b683e19f98a8a5b72cf6f0d4261/fastspec-0.2.15.tar.gz", hash = "sha256:8fe9c5ef5e57e976da159c12e0ce8e6f56640c5a0b07adfe4aab44af66e299b6", size = 31411, upload-time = "2026-12-15T14:26:19.511Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7f/42/f14dfd49fb118a79c85195e86b5ffb641d669825b5ba50be67136d021482/fastspec-0.2.21.tar.gz", hash = "sha256:5330eb2ce1fb02739831aa81facd910b964c69a9ecff0baa6724f3db1670f79e", size = 32595, upload-time = "2026-12-31T09:35:33.954Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/10/5a/459c0ade9e9e0906c1aca0f1e2e0dede2c7fa91128dd3f5a384a2ccc39ba/fastspec-0.2.15-py3-none-any.whl", hash = "sha256:7c264da589adfdd76f86810e93a25b69985c81f3d5ed5affe54981c6d9885d69", size = 28792, upload-time = "2026-12-15T14:26:18.552Z" },
+    { url = "https://files.pythonhosted.org/packages/12/42/6b777f2c4b225c843bc20f37e413edc1ec009912c7ee54c683cc3e54a3c4/fastspec-0.2.21-py3-none-any.whl", hash = "sha256:5f74c477c6cbab8b3e71c42da5f9436f05c47454cebd38bfba7e13eed382fdce", size = 29994, upload-time = "2026-12-31T09:35:32.716Z" },
 ]
 
 [[package]]
 name = "fasttransport"
-version = "0.0.6"
+version = "0.0.12"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "fastcore" },
     { name = "httpx2" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1d/8c/d706ee5fc0c2732e8181faa3857127be43616c1b592567eac8f7f9d64d7f/fasttransport-0.0.6.tar.gz", hash = "sha256:a2f89734eb1f0719d1325e130fa21e0dfcde7c620e788905f076f03f73aadcd6", size = 16124, upload-time = "2026-12-15T19:50:21.899Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/05/ca/81a7f9b021989d7ddb9c5102d0ce0bc075e90490594e9b051f3b0146beab/fasttransport-0.0.12.tar.gz", hash = "sha256:a1e1842131145a33473dfb3df34d58488bab7228e0de17ce0f243a63d38e6b31", size = 18016, upload-time = "2026-12-31T09:31:10.664Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1f/70/f99934c60c7b6fa91210abec907a2672ee3773d66c53119a081f2d6f5143/fasttransport-0.0.6-py3-none-any.whl", hash = "sha256:d8b1e677ec05c65a988f6f4a6fd7b6c36f310bdc2c772d0f248847d0a53d6ab6", size = 14388, upload-time = "2026-12-15T19:50:20.998Z" },
+    { url = "https://files.pythonhosted.org/packages/05/ba/88c1d163a178237dcba914ef35c00258a802d452257ff6011502b6ae1fe9/fasttransport-0.0.12-py3-none-any.whl", hash = "sha256:f5f83ae6ce320214b0c9f96c54f79d91193021d5c8796a5cfbe75ab1819c10f7", size = 15696, upload-time = "2026-12-31T09:31:09.018Z" },
 ]
 
 [[package]]
 name = "ghapi"
-version = "2.1.11"
+version = "2.1.16"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "fastcore" },
     { name = "fastspec" },
     { name = "fasttransport" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/88/fe/bc4858e3ed415dd90c458cb2fa7e1c7b2aab562bd002ea83489dfbeb63b3/ghapi-2.1.11.tar.gz", hash = "sha256:8cf112f75b473b26c8367188bbd8f0db117206b20ea87b11a4b2983e8296e8d8", size = 407854, upload-time = "2026-12-21T19:28:12.973Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ac/31/9d2be6eba956612b946728958383a62d9320fc073925e9acb424c1a86263/ghapi-2.1.16.tar.gz", hash = "sha256:e6ddee30677bb58d5cab102311915b865c26513029b4b7cf43ff147f9bd57c2a", size = 408200, upload-time = "2026-12-27T19:19:08.605Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bb/69/4b5fcc6ced33b0336fd54a5f658f0d1a9f4281ff38e2a153240970bb963d/ghapi-2.1.11-py3-none-any.whl", hash = "sha256:098a5729002ac70c86105b54f3118406a98e4f9f873412e6c8416e559baa36b2", size = 409195, upload-time = "2026-12-21T19:28:08.627Z" },
+    { url = "https://files.pythonhosted.org/packages/9a/74/3eaa76625ac99efe754783b307d96b120b29ed5f75fd2ececb88e9d76233/ghapi-2.1.16-py3-none-any.whl", hash = "sha256:fba3c7653a5ee38a650f57a24b7aef748a27455026e595b4205e9289e226aca3", size = 409531, upload-time = "2026-12-27T19:19:07.138Z" },
 ]
 
 [[package]]
